@@ -1,0 +1,35 @@
+.subject-container {
+  background-color: #f4f6f8;
+  border: 1px solid #e1e4e8;
+  border-radius: 8px; 
+  padding: 20px;
+  max-width: 400px; 
+  margin: 20px auto; 
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+  font-family: Arial, sans-serif;
+}
+
+.subject-title {
+  color: #2c3e50;
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 10px;
+}
+
+.subject-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.subject-item {
+  background-color: #ffffff;
+  color: #34495e;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border-left: 5px solid #3498db;
+  font-weight: bold;
+}
